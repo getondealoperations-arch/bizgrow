@@ -8,7 +8,7 @@ export const site = {
   get url() { return (process.env.SITE_URL || "http://localhost:3000").replace(/\/$/, ""); },
   phone: ph(process.env.NEXT_PUBLIC_PHONE || "+91 93261 75042", "Phone"),
   email: ph(process.env.NEXT_PUBLIC_EMAIL, "Email"),
-  whatsapp: ph(process.env.NEXT_PUBLIC_WHATSAPP, "WhatsApp"),
+  whatsapp: ph(process.env.NEXT_PUBLIC_WHATSAPP || "919326175042", "WhatsApp"),
   address: ph(process.env.NEXT_PUBLIC_ADDRESS, "Office address"),
   linkedin: process.env.NEXT_PUBLIC_LINKEDIN || "",
   instagram: process.env.NEXT_PUBLIC_INSTAGRAM || "",
