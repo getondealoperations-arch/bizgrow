@@ -12,7 +12,7 @@ export default function Hero({ banner }: { banner?: string }) {
           <h1 className="mt-3 text-4xl font-semibold leading-tight !text-white sm:text-6xl"><span className="block">Grow Smarter.</span> <span className="block">Scale Faster.</span> <span className="block">Achieve More.</span></h1>
           <p className="mt-5 max-w-xl text-lg text-white/80">At Bizgrow Solutions, we help businesses unlock new opportunities through strategic business development, customer acquisition, lead generation and growth-driven solutions.</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row [&>a]:max-sm:w-full">
-            <Link href="/contact?form=consultation" className="btn btn-primary">Get Free Consultation</Link>
+            <Link href="/contact?form=consultation" className="btn btn-primary">Let’s Build Your Next Business Move. Start a Discussion</Link>
             <Link href="/services" className="btn btn-outline-light">Explore Our Solutions</Link>
           </div>
         </div>

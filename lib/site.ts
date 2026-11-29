@@ -6,7 +6,7 @@ const ph = (v: string | undefined, label: string) => ({ value: v || "", text: v 
 export const site = {
   // server-only (SITE_URL is not NEXT_PUBLIC): getter so browser bundles never evaluate it
   get url() { return (process.env.SITE_URL || "http://localhost:3000").replace(/\/$/, ""); },
-  phone: ph(process.env.NEXT_PUBLIC_PHONE, "Phone"),
+  phone: ph(process.env.NEXT_PUBLIC_PHONE || "+91 93261 75042", "Phone"),
   email: ph(process.env.NEXT_PUBLIC_EMAIL, "Email"),
   whatsapp: ph(process.env.NEXT_PUBLIC_WHATSAPP, "WhatsApp"),
   address: ph(process.env.NEXT_PUBLIC_ADDRESS, "Office address"),

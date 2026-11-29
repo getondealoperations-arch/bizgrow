@@ -45,7 +45,7 @@ export default function Header() {
           <Link href="/contact?form=partnership" className="group hidden items-center gap-1 whitespace-nowrap 2xl:flex text-[0.92rem] font-semibold text-navy hover:text-brand-text">
             Let’s Grow Together <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">→</span>
           </Link>
-          <Link href="/contact?form=consultation" className="btn btn-primary whitespace-nowrap !px-5 !py-2.5">Get Free Consultation</Link>
+          <Link href="/contact?form=consultation" className="btn btn-primary whitespace-nowrap !px-5 !py-2.5">Start a Discussion</Link>
         </div>
 
         <button className="-mr-2 rounded-lg p-2 xl:hidden" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen(!open)}>
@@ -61,7 +61,7 @@ export default function Header() {
                 className={`block border-b border-line/70 py-3.5 text-base font-medium ${active(n.href) ? "text-brand-text" : "text-ink"}`}>{n.label}</Link>
             ))}
             <div className="flex flex-col gap-3 py-5">
-              <Link href="/contact?form=consultation" onClick={() => setOpen(false)} className="btn btn-primary">Get Free Consultation</Link>
+              <Link href="/contact?form=consultation" onClick={() => setOpen(false)} className="btn btn-primary">Let’s Build Your Next Business Move. Start a Discussion</Link>
               <Link href="/contact?form=partnership" onClick={() => setOpen(false)} className="btn btn-ghost">Let’s Grow Together</Link>
             </div>
           </nav>

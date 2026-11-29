@@ -31,7 +31,7 @@ export default async function Contact({ searchParams }: PageProps<"/contact">) {
             <div className="card text-sm">
               <h2 className="text-xl">Contact details</h2>
               <ul className="mt-3 space-y-2 text-muted">
-                <li><b className="text-navy">Phone:</b> {site.phone.text}</li>
+                <li><b className="text-navy">Phone:</b> <a href={`tel:${site.phone.value.replace(/[^\d+]/g, "")}`} className="underline">{site.phone.text}</a></li>
                 <li><b className="text-navy">Email:</b> {site.email.set ? <a href={`mailto:${site.email.value}`} className="underline">{site.email.text}</a> : site.email.text}</li>
                 <li><b className="text-navy">WhatsApp:</b> {wa ? <a className="underline" href={wa}>Chat now</a> : site.whatsapp.text}</li>
                 <li><b className="text-navy">Office:</b> {site.address.text}</li>

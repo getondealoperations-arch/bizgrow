@@ -32,7 +32,7 @@ export default function Footer() {
         <div>
           <h3 className="font-sans text-sm font-semibold !text-white">Contact</h3>
           <ul className="mt-3 space-y-2 text-sm text-white/75">
-            <li>{site.phone.text}</li><li>{site.email.set ? <a href={`mailto:${site.email.value}`} className="hover:underline">{site.email.text}</a> : site.email.text}</li><li>WhatsApp: {site.whatsapp.set ? `+${site.whatsapp.value.replace(/\D/g, "")}` : site.whatsapp.text}</li><li>{site.address.text}</li>
+            <li><a href={`tel:${site.phone.value.replace(/[^\d+]/g, "")}`} className="hover:underline">{site.phone.text}</a></li><li>{site.email.set ? <a href={`mailto:${site.email.value}`} className="hover:underline">{site.email.text}</a> : site.email.text}</li><li>WhatsApp: {site.whatsapp.set ? `+${site.whatsapp.value.replace(/\D/g, "")}` : site.whatsapp.text}</li><li>{site.address.text}</li>
           </ul>
           <h3 className="mt-6 font-sans text-sm font-semibold !text-white">Industries</h3>
           <p className="mt-2 text-sm"><Link href="/industries" className={col}>All {industries.length} industries →</Link></p>
