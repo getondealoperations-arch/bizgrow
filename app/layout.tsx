@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: { default: `${brand.name} – Business Growth Consulting & Lead Generation`, template: `%s | ${brand.name}` },
   description: "Bizgrow Solutions is an independent business development and growth solutions company: lead generation, sales growth, digital marketing, partnerships and expansion.",
   openGraph: { siteName: brand.name, type: "website", images: [{ url: "/logo/06-logo-on-white.png", width: 2400, height: 1200, alt: brand.name }] },
-  verification: process.env.NEXT_PUBLIC_SEARCH_CONSOLE_TOKEN ? { google: process.env.NEXT_PUBLIC_SEARCH_CONSOLE_TOKEN } : undefined,
+  verification: { google: "xz-sbMGvIpX0O31ngFqgZyNJ_IxBEd6m_WYoHJjBHeM" },
 };
 
 const orgLd = {
