@@ -9,7 +9,7 @@ export const site = {
   phone: ph(process.env.NEXT_PUBLIC_PHONE || "+91 93261 75042", "Phone"),
   email: ph(process.env.NEXT_PUBLIC_EMAIL, "Email"),
   whatsapp: ph(process.env.NEXT_PUBLIC_WHATSAPP || "919326175042", "WhatsApp"),
-  address: ph(process.env.NEXT_PUBLIC_ADDRESS, "Office address"),
+  address: ph(process.env.NEXT_PUBLIC_ADDRESS || "BizGrow Solutions, Orbit Premises, 205, Chincholi Bunder Rd, Malad, Ram Nagar, Malad West, Mumbai, Maharashtra 400064", "Office address"),
   linkedin: process.env.NEXT_PUBLIC_LINKEDIN || "",
   instagram: process.env.NEXT_PUBLIC_INSTAGRAM || "",
   facebook: process.env.NEXT_PUBLIC_FACEBOOK || "",
